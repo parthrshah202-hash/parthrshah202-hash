@@ -25,7 +25,7 @@ I like working on problems where data is messy, schemas are inconsistent, and th
 Currently building **FinFlow** — a financial data pipeline that uses semantic mapping, embeddings, and PostgreSQL/pgvector to handle inconsistent bank statements, UPI exports, and broker data.
 
 - 🎓 B.Tech Computer Engineering, PICT (2025–2029) · **9.85 CGPA**
-- 💻 **250+ LeetCode problems** · 1400+ contest rating
+- 💻 **300+ LeetCode problems** · 1600+ contest rating
 - ⭐ **5★ HackerRank** in C++ & Problem Solving
 - 📍 Looking for **Software Engineering, Data Engineering, and Applied AI/ML** opportunities
 
